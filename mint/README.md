@@ -15,6 +15,7 @@
 
 ## Startup entries
 
+- `bash -c 'while sleep 60; do ~/.local/bin/low-disk-space.sh; done'`
 - `flatpak update -y`
 - `nemo "google-drive://<email address>/"` (see "Make Google Drive connect on login")
 
