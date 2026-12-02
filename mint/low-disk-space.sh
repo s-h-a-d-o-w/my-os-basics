@@ -7,7 +7,7 @@ df -P -l | awk 'NR > 1 {print $5, $6}' |
 while read -r percent mount; do
     used=${percent%\%}
     # Skip pseudo-filesystems and check only filesystems at or above the threshold.
-    case "$mount" in /proc*|/sys*|/run*|/dev*) continue ;; esac
+    case "$mount" in /proc*|/sys*|/run*|/dev*|/tmp|/tmp/*) continue ;; esac
 
     # Use a stable filename for each mount point.
     key=$(printf '%s' "$mount" | tr '/ ' '__')
@@ -20,4 +20,3 @@ while read -r percent mount; do
         rm -f "$state"
     fi
 done
-
