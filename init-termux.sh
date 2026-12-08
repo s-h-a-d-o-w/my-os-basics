@@ -13,8 +13,9 @@ if [[ ! -d "$HOME/.oh-my-zsh" ]]; then
 fi
 if [[ ! -d "${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/plugins/zsh-history-substring-search" ]]; then
   git clone https://github.com/zsh-users/zsh-history-substring-search ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-history-substring-search
+  git clone https://github.com/zsh-users/zsh-autosuggestions ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-autosuggestions
 fi
-sed -i 's/^plugins=(.*)/plugins=(git zsh-history-substring-search)/' ~/.zshrc
+sed -i 's/^plugins=(.*)/plugins=(git zsh-autosuggestions zsh-history-substring-search)/' ~/.zshrc
 echo "Installed zsh"
 
 ## enable oh-my-zsh auto update but with 10 day cooldown
