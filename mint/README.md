@@ -1,3 +1,7 @@
+## Settings
+
+- Accessibility => Large text. (Fractional UI scaling is totally useless.)
+
 ## Best sudo prompt UX
 
 - [gaze](https://github.com/GunduLabs/gaze) - [disable it on the login screen for keyring unlocking](https://gaze.gundulabs.com/guide/lightdm.html#turning-it-off)!
