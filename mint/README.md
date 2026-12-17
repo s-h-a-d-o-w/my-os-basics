@@ -1,6 +1,7 @@
 ## Settings
 
 - Accessibility => Large text. (Fractional UI scaling is totally useless.)
+- Disks - add mount points for all permanent non-system disks. Because default udisk mounting sucks! (Some tool will write when a disk becomes temporarily unavailable and then its mount path changes!)
 
 ## Best sudo prompt UX
 
