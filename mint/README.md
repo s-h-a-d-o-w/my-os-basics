@@ -17,6 +17,7 @@
 - meld
 - ncdu
 - simplescreenrecorder
+- (footswitch - instead of Elfkey, that bloated crap)
 
 ## Startup entries
 
