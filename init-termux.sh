@@ -1,4 +1,6 @@
 #!/data/data/com.termux/files/usr/bin/bash
+# Run like this: `bash init-termux.sh`
+# `exit` after installation to get zsh in a new session.
 
 pkg update
 pkg upgrade -y
