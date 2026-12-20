@@ -98,6 +98,15 @@ export LS_COLORS="ow=30;101:tw=30;101" # red background for directories with dan
 EOF
 echo "Installed zsh mods"
 
+## CMake / VSCodium AppImage compatibility fix
+if ! grep -qF 'unset ARGV0' ~/.zshrc; then
+  cat >> ~/.zshrc << 'EOF'
+
+# Fix CMake issues when running VSCodium AppImage
+[[ -n $APPIMAGE ]] && unset ARGV0
+EOF
+fi
+
 ## change default shell to zsh (HAS TO BE LAST, MIGHT PROMPT!)
 echo "Change default shell to zsh..."
 sudo chsh -s "$(which zsh)" "$(id -un)"
